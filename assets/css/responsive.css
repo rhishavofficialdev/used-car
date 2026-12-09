@@ -1,0 +1,2 @@
+/* Breakpoint tweaks live next to components in style.css and admin.css; extend here. */
+@media(max-width:576px){.search-box{padding:16px}.hero{padding-top:64px}.big-price{font-size:1.6rem}}
